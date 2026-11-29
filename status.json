@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T22:17:00+01:00",
+  "updated": "2026-11-29T08:25:00+01:00",
   "groups": [
     {
       "id": "section-mvfdaa5r-1",
@@ -29,8 +29,8 @@
       "status": "attention",
       "agents": [
         {"id": "41171a75-f867-4403-a3e8-f5bcaa47200e", "name": "CFO", "status": "healthy"},
-        {"id": "db70b5b4-37e3-430a-a3d4-21a0dd48fb5b", "name": "CEO", "status": "attention"},
-        {"id": "4add150d-b813-4f6b-a7b1-943b249d36bc", "name": "COO", "status": "healthy"}
+        {"id": "db70b5b4-37e3-430a-a3d4-21a0dd48fb5b", "name": "CEO", "status": "healthy"},
+        {"id": "4add150d-b813-4f6b-a7b1-943b249d36bc", "name": "COO", "status": "attention"}
       ]
     },
     {
